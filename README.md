@@ -18,11 +18,11 @@ Preview images of the final dashboard for quick reference.
 
  Key Features & Insights
  Sales trend analysis over time
-🌍 Regional performance comparison
-🏆 Top products and categories identification
-💰 Revenue breakdown and KPIs
-🔍 Interactive filters and slicers for dynamic analysis
-🛠️ Tools & Technologies Used
+Regional performance comparison
+Top products and categories identification
+Revenue breakdown and KPIs
+Interactive filters and slicers for dynamic analysis
+Tools & Technologies Used
 
 
 Business Impact
@@ -32,7 +32,8 @@ This dashboard helps stakeholders:
 Make informed business decisions
 Monitor key performance indicators (KPIs)
 Identify growth opportunities and areas of improvement
-📌 Future Enhancements
+
+Future Enhancements
 Integration with live database sources
 Advanced DAX calculations
 Predictive analytics using Power BI
