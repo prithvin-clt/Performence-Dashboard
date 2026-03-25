@@ -39,6 +39,4 @@ Advanced DAX calculations
 Predictive analytics using Power BI
 
 
-📬 Contact
-
-Feel free to connect for collaboration or opportunities.<img width="1920" height="1080" alt="Screenshot 2026-03-25 160017" src="https://github.com/user-attachments/assets/c1077f8d-8b73-4a4c-b2c0-3145df77394e" />
+<img width="1920" height="1080" alt="Screenshot 2026-03-25 160017" src="https://github.com/user-attachments/assets/c1077f8d-8b73-4a4c-b2c0-3145df77394e" />
